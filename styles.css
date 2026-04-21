@@ -1,0 +1,763 @@
+/* =========================
+   RESET
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f2f0ea;
+    color: #0f172a;
+    transition: 0.3s;
+}
+
+/* =========================
+   DARK MODE
+========================= */
+.dark {
+    background: #0f172a;
+    color: #000000;
+}
+
+.dark .title {
+    color: white;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.navbar {
+    position: sticky;
+    top: 0;
+    background: #A8D5E3;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    z-index: 1000;
+}
+
+.logo {
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: black;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #1b00f2;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+.btn {
+    padding: 10px 18px;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    background: #000;
+    color: white;
+}
+
+/* =========================
+   PROFILE BUTTON
+========================= */
+.profile-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: none;
+    background: rgba(37, 99, 235, 0.2);
+    color: white;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+}
+
+.profile-btn:hover {
+    background: rgba(37, 99, 235, 0.5);
+    transform: scale(1.1);
+}
+
+/* =========================
+   HERO
+========================= */
+.hero {
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: url("./assets/hero-bg.jpg") center/cover no-repeat;
+}
+
+.hero h1 {
+    font-size: 50px;
+}
+
+.hero-btn {
+    margin-top: 15px;
+    display: inline-block;
+    padding: 12px 20px;
+    background: #38bdf8;
+    border-radius: 25px;
+    color: white;
+    text-decoration: none;
+}
+
+/* =========================
+   GRID / CARDS (HOME)
+========================= */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 40px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.dark .card {
+    background: #1e293b;
+    color: #f1f5f9;
+}
+
+/* =========================
+   COUNTER
+========================= */
+.counter {
+    font-size: 30px;
+    font-weight: bold;
+    color: #38bdf8;
+}
+
+/* =========================
+   FOOTER
+========================= */
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: #A8D5E3;
+    color: black;
+}
+
+/* =========================
+   HAMBURGER
+========================= */
+.hamburger {
+    display: none;
+    background: transparent;
+    border: none;
+    font-size: 22px;
+}
+
+/* =========================
+   DROPDOWN MENU
+========================= */
+.dropdown {
+    position: absolute;
+    top: 70px;
+    right: 15px;
+    width: 220px;
+    background: #0f172a;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: 0.3s ease;
+}
+
+.dropdown a {
+    padding: 12px 15px;
+    color: white;
+    text-decoration: none;
+}
+
+.dropdown a:hover {
+    background: #38bdf8;
+}
+
+.dropdown.active {
+    max-height: 400px;
+    opacity: 1;
+}
+
+.dropdown-btn {
+    padding: 10px 18px;
+    border: none;
+    /* border-radius: 20px; */
+    background: #000;
+    color: white;
+    cursor: pointer;
+}
+
+/* =========================
+   OVERLAY
+========================= */
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s;
+}
+
+.overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* =========================
+   TRIVIA 
+========================= */
+.trivia-section {
+    text-align: center;
+    padding: 20px 20px;
+}
+
+.trivia-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px;
+}
+
+/* CARD */
+.trivia-card {
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+/* IMAGE */
+.trivia-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    transition: 0.3s ease;
+}
+
+/* TEXT */
+.trivia-card p {
+    padding: 12px;
+    font-size: 15px;
+}
+
+/* HOVER ZOOM (NETFLIX STYLE) */
+.trivia-card:hover {
+    transform: scale(1.05);
+}
+
+.trivia-card:hover img {
+    transform: scale(1.1);
+}
+
+/* FILTER BUTTONS */
+.filter-box {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.filter-box button {
+    padding: 10px 15px;
+    margin: 5px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    background: #38bdf8;
+    color: white;
+    transition: 0.3s;
+}
+
+.filter-box button:hover {
+    background: #0ea5e9;
+}
+
+/* DARK MODE */
+.dark .trivia-card {
+    background: #1e293b;
+    color: white;
+}
+
+/* =========================
+   CATEGORIES
+========================= */
+
+.title {
+    color: rgb(7, 7, 7);
+    margin-bottom: 40px;
+}
+
+.category-section {
+    padding: 60px 20px;
+    text-align: center;
+    height: 83vh;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.category-card {
+    display: block;
+    padding: 30px;
+    background: white;
+    border-radius: 15px;
+    text-decoration: none;
+    color: #0f172a;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.category-card i {
+    font-size: 30px;
+    margin-bottom: 10px;
+    color: #38bdf8;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+    background: #38bdf8;
+    color: white;
+}
+
+.category-card:hover i {
+    color: white;
+}
+
+/* DARK MODE */
+.dark .category-card {
+    background: #1e293b;
+    color: white;
+}
+
+/* =========================
+   QUIZ
+========================= */
+.quiz-box {
+    max-width: 700px;
+    margin: 60px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+#question {
+    font-size: 22px;
+    margin: 20px 0;
+}
+
+.option-btn {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: #e2e8f0;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.option-btn:hover {
+    background: #38bdf8;
+    color: white;
+}
+
+.bottom-bar {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+#timer {
+    color: #38bdf8;
+}
+
+
+
+/* =========================
+   DARK MODE QUIZ
+========================= */
+.dark .quiz-box {
+    background: #1e293b;
+    color: white;
+}
+
+.dark .option-btn {
+    background: #334155;
+    color: white;
+}
+
+/* SCORES SECTION */
+.scores-section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.scores-section h1 {
+    font-size: 36px;
+    color: white;
+}
+
+.scores-section p {
+    color: #64748b;
+    margin-bottom: 30px;
+}
+
+/* TOP 3 CARDS */
+.leaderboard {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.score-card {
+    background: white;
+    padding: 20px;
+    border-radius: 16px;
+    width: 150px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.score-card span {
+    font-size: 30px;
+}
+
+.score-card h3 {
+    margin: 10px 0 5px;
+}
+
+.score-card:hover {
+    transform: translateY(-5px);
+}
+
+/* COLORS */
+.gold {
+    background: #fff7cc;
+}
+
+.silver {
+    background: #ddc1e0;
+}
+
+.bronze {
+    background: #ffe4c7;
+}
+
+/* TABLE */
+.table-box {
+    max-width: 600px;
+    margin: auto;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+th {
+    background: #38bdf8;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+tr:hover {
+    background: #f1f5f9;
+}
+
+/* DARK MODE */
+.dark .score-card,
+.dark table {
+    background: #1e293b;
+    color: white;
+}
+
+.dark th {
+    background: #0ea5e9;
+}
+
+.dark tr:hover {
+    background: #334155;
+}
+
+/* SUBSCRIBE SECTION */
+.subscribe-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+}
+
+/* BOX */
+.subscribe-box {
+    background: white;
+    padding: 40px;
+    border-radius: 16px;
+    text-align: center;
+    max-width: 400px;
+    width: 90%;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* ICON */
+.subscribe-box .icon {
+    font-size: 40px;
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+/* INPUT */
+.subscribe-box input {
+    width: 100%;
+    padding: 12px;
+    margin: 15px 0;
+    border-radius: 10px;
+    border: 1px solid #cbd5e1;
+    outline: none;
+}
+
+/* BUTTON */
+.subscribe-btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    background: #38bdf8;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.subscribe-btn:hover {
+    background: #0ea5e9;
+}
+
+/* SUCCESS MESSAGE */
+.success-msg {
+    margin-top: 10px;
+    color: green;
+    font-size: 14px;
+}
+
+/* DARK MODE */
+.dark .subscribe-box {
+    background: #1e293b;
+    color: white;
+}
+
+.dark input {
+    background: #334155;
+    border: none;
+    color: white;
+}
+
+/* =========================
+   SUBSCRIBE BOX
+========================= */
+.subscribe-box input {
+    width: 100%;
+    padding: 12px;
+    margin: 15px 0;
+    border-radius: 10px;
+    border: 1px solid #cbd5e1;
+    outline: none;
+    transition: 0.3s;
+}
+
+.subscribe-btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    background: #38bdf8;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.subscribe-btn:hover {
+    background: #0ea5e9;
+}
+
+.success-msg {
+    margin-top: 10px;
+    font-size: 14px;
+    color: green;
+}
+
+/* =========================
+   CONTACT SECTION
+========================= */
+.contact-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 70px 20px;
+}
+
+/* CONTACT CARD */
+.contact-card {
+    width: 100%;
+    max-width: 520px;
+    background: white;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.contact-card h2 {
+    margin-bottom: 10px;
+}
+
+.contact-card p {
+    margin-bottom: 20px;
+    color: #64748b;
+}
+
+/* FORM */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* INPUTS */
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #cbd5e1;
+    outline: none;
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+.contact-form textarea {
+    resize: none;
+    min-height: 120px;
+}
+
+/* FOCUS EFFECT */
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #38bdf8;
+    box-shadow: 0 0 8px rgba(56, 189, 248, 0.3);
+}
+
+/* BUTTON */
+.contact-form button {
+    padding: 12px;
+    border: none;
+    border-radius: 12px;
+    background: #38bdf8;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background: #0ea5e9;
+    transform: translateY(-2px);
+}
+
+/* MESSAGE */
+#contactMsg {
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+/* =========================
+   DARK MODE
+========================= */
+.dark .contact-card {
+    background: #1e293b;
+    color: white;
+}
+
+.dark .contact-card p {
+    color: #cbd5e1;
+}
+
+.dark .contact-form input,
+.dark .contact-form textarea {
+    background: #0f172a;
+    color: white;
+    border: 1px solid #334155;
+}
+
+.dark .contact-form input:focus,
+.dark .contact-form textarea:focus {
+    border-color: #38bdf8;
+    box-shadow: 0 0 8px rgba(56, 189, 248, 0.2);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 1024px) {
+    .nav-links {
+        display: none;
+    }
+
+    .hamburger {
+        display: block;
+    }
+}

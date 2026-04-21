@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categories</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="navbar">
+
+        <div class="logo">
+            <i class="fa-solid fa-globe"></i> World Trivia
+        </div>
+
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="trivia.html">Trivia</a></li>
+                <li><a href="categories.html">Categories</a></li>
+                <li><a href="leaderboard.html">Leaderboard</a></li>
+                <li><a href="subscribe.html">Subscribe</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="quiz.html" style="color: #ff0000;">Quiz</a></li>
+                <li><button class="btn" id="themeBtn">🌙 Dark Mode</button></li>
+                <li><a href="adminpanel.html"><button class="profile-btn"><i class="fa-solid fa-user"></i></button></a>
+                </li>
+            </ul>
+        </nav>
+
+        <button class="hamburger" id="hamburger">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </header>
+
+    <!-- DROPDOWN MENU -->
+    <div class="dropdown" id="dropdownMenu">
+        <a href="index.html">Home</a>
+        <a href="trivia.html">Trivia</a>
+        <a href="categories.html">Categories</a>
+        <a href="leaderboard.html">Leaderboard</a>
+        <a href="subscribe.html">Subscribe</a>
+        <a href="contact.html">Contact</a>
+        <a href="quiz.html">Quiz</a>
+        <a href="adminpanel.html"><i class="fa-solid fa-user"></i> Profile</a>
+        <button class="dropdown-btn" id="themeBtnDropdown">🌙 Dark Mode </button>
+    </div>
+
+    <div class="overlay" id="overlay"></div>
+
+    <!-- ================= MAIN ================= -->
+    <main>
+
+        <section class="category-section">
+
+            <h1 class="title">Choose a Category 🎯</h1>
+
+            <div class="category-grid">
+
+                <a href="quiz.html?category=history" class="category-card">
+
+                    <i class="fa-solid fa-landmark"></i>
+
+                    <h3>History</h3>
+                    <p>Ancient civilizations & events</p>
+
+                </a>
+
+                <a href="quiz.html?category=geography" class="category-card">
+
+                    <i class="fa-solid fa-earth-americas"></i>
+
+                    <h3>Geography</h3>
+                    <p>Countries, maps & capitals</p>
+
+                </a>
+
+                <a href="quiz.html?category=science" class="category-card">
+
+                    <i class="fa-solid fa-flask"></i>
+
+                    <h3>Science</h3>
+                    <p>Space, physics & biology</p>
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+
+        <p>© 2026 World Trivia. All rights reserved.</p>
+
+        <div class="socials">
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-x-twitter"></i>
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

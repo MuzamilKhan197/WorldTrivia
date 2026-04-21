@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>World Trivia - Quiz </title>
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+
+    <header class="navbar">
+
+        <div class="logo">
+            <i class="fa-solid fa-globe"></i> World Trivia
+        </div>
+
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="trivia.html">Trivia</a></li>
+                <li><a href="categories.html">Categories</a></li>
+                <li><a href="leaderboard.html">Leaderboard</a></li>
+                <li><a href="subscribe.html">Subscribe</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="quiz.html" style="color: #ff0000;">Quiz</a></li>
+                <li><button class="btn" id="themeBtn">🌙 Dark Mode</button></li>
+                <li><a href="adminpanel.html"><button class="profile-btn"><i class="fa-solid fa-user"></i></button></a>
+                </li>
+            </ul>
+        </nav>
+
+        <button class="hamburger" id="hamburger">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </header>
+
+    <!-- DROPDOWN MENU -->
+    <div class="dropdown" id="dropdownMenu">
+        <a href="index.html">Home</a>
+        <a href="trivia.html">Trivia</a>
+        <a href="categories.html">Categories</a>
+        <a href="leaderboard.html">Leaderboard</a>
+        <a href="subscribe.html">Subscribe</a>
+        <a href="contact.html">Contact</a>
+        <a href="quiz.html">Quiz</a>
+        <a href="adminpanel.html"><i class="fa-solid fa-user"></i> Profile</a>
+        <button class="dropdown-btn" id="themeBtnDropdown">🌙 Dark Mode </button>
+    </div>
+
+    <div class="overlay" id="overlay"></div>
+
+    <main>
+
+        <section class="quiz-box">
+
+            <h1 id="quizTitle">Quiz</h1>
+
+            <div id="quiz-container">
+
+                <h2 id="question">Loading...</h2>
+
+                <div id="options"></div>
+
+                <div class="bottom-bar">
+                    <h3 id="timer">Time: 30</h3>
+                    <button class="btn" id="nextBtn">Next</button>
+                </div>
+
+            </div>
+
+            <div id="result" style="display:none;">
+                <h2>🎉 Quiz Completed</h2>
+                <p id="finalScore"></p>
+                <button class="btn" onclick="location.reload()">Play Again</button>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

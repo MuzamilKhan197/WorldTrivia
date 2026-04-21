@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Trivia - Trivia</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="navbar">
+
+        <div class="logo">
+            <i class="fa-solid fa-globe"></i> World Trivia
+        </div>
+
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="trivia.html">Trivia</a></li>
+                <li><a href="categories.html">Categories</a></li>
+                <li><a href="leaderboard.html">Leaderboard</a></li>
+                <li><a href="subscribe.html">Subscribe</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="quiz.html" style="color: #ff0000;">Quiz</a></li>
+
+                <li>
+                    <button class="btn" id="themeBtn">🌙 Dark Mode</button>
+                </li>
+            </ul>
+        </nav>
+
+        <button class="hamburger" id="hamburger">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+    </header>
+
+    <!-- ================= DROPDOWN ================= -->
+    <div class="dropdown" id="dropdownMenu">
+
+        <a href="index.html">Home</a>
+        <a href="trivia.html">Trivia</a>
+        <a href="categories.html">Categories</a>
+        <a href="leaderboard.html">Leaderboard</a>
+        <a href="subscribe.html">Subscribe</a>
+        <a href="contact.html">Contact</a>
+        <a href="quiz.html">Quiz</a>
+
+        <!-- kept same functionality -->
+        <button class="dropdown-btn" id="themeBtnDropdown">
+            🌙 Dark Mode
+        </button>
+
+    </div>
+
+    <!-- OVERLAY -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- ================= MAIN CONTENT ================= -->
+    <main>
+
+        <section class="trivia-section">
+
+            <h1 class="title">🌍 Amazing Trivia Facts</h1>
+
+            <!-- FILTER BUTTONS -->
+            <div class="filter-box">
+                <button onclick="filterTrivia('all')">All</button>
+                <button onclick="filterTrivia('science')">Science</button>
+                <button onclick="filterTrivia('history')">History</button>
+                <button onclick="filterTrivia('geography')">Geography</button>
+            </div>
+
+            <!-- TRIVIA GRID -->
+            <div class="trivia-grid">
+
+                <!-- SCIENCE -->
+                <div class="trivia-card science">
+                    <img src="./assets/trivia-earth-from-space.jpg" alt="Planet Earth from space">
+                    <p>Earth is the only planet not named after a god.</p>
+                </div>
+
+                <div class="trivia-card science">
+                    <img src="./assets/trivia-octopus-underwater.jpg" alt="Octopus underwater">
+                    <p>Octopuses have three hearts.</p>
+                </div>
+
+                <div class="trivia-card science">
+                    <img src="./assets/Human-brain-illustration.jpg" alt="Human brain illustration">
+                    <p>The human brain uses about 20% of body energy.</p>
+                </div>
+
+                <div class="trivia-card science">
+                    <img src="./assets/Lightning striking during storm.webp" alt="Lightning storm">
+                    <p>Lightning is hotter than the surface of the sun.</p>
+                </div>
+
+                <div class="trivia-card science">
+                    <img src="./assets/planet-venus-illustration.jpg" alt="Planet Venus">
+                    <p>A day on Venus is longer than its year.</p>
+                </div>
+
+                <!-- HISTORY -->
+                <div class="trivia-card history">
+                    <img src="./assets/Egyptian-pyramids-in-desert.jfif" alt="Egyptian pyramids">
+                    <p>The Egyptian pyramids are over 4,500 years old.</p>
+                </div>
+
+                <div class="trivia-card history">
+                    <img src="./assets/roman-colosseum-ruins.jfif" alt="Roman Colosseum">
+                    <p>The Roman Colosseum could hold 50,000 people.</p>
+                </div>
+
+                <div class="trivia-card history">
+                    <img src="./assets/Great-Wall-of-China -andscape.jfif" alt="Great Wall of China">
+                    <p>The Great Wall of China is over 21,000 km long.</p>
+                </div>
+
+                <div class="trivia-card history">
+                    <img src="./assets/Ancient-egyptian-civilization-artifacts.jfif" alt="Ancient Egypt artifacts">
+                    <p>Ancient Egyptians used toothpaste made from ashes.</p>
+                </div>
+
+                <!-- GEOGRAPHY -->
+                <div class="trivia-card geography">
+                    <img src="./assets/deep-blue-ocean-waves.jpg" alt="Ocean waves">
+                    <p>We have explored less than 5% of Earth’s oceans.</p>
+                </div>
+
+                <div class="trivia-card geography">
+                    <img src="./assets/snowy-mountain-peak.jpeg" alt="Mount Everest">
+                    <p>Mount Everest grows a few millimeters every year.</p>
+                </div>
+
+                <div class="trivia-card geography">
+                    <img src="./assets/antarctica-icy-desert-landscape.jpg" alt="Antarctica">
+                    <p>Antarctica is the largest desert in the world.</p>
+                </div>
+
+                <div class="trivia-card geography">
+                    <img src="./assets/sahara-desert.webp" alt="Sahara desert">
+                    <p>The Sahara Desert was once a green land.</p>
+                </div>
+
+                <div class="trivia-card geography">
+                    <img src="./assets/russia-map-2022.avif" alt="Russia map">
+                    <p>Russia is the largest country in the world.</p>
+                </div>
+
+                <!-- EXTRA -->
+                <div class="trivia-card science">
+                    <img src="./assets/outer-space-stars-galaxy-view.webp" alt="Galaxy space">
+                    <p>There are more stars than grains of sand on Earth.</p>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+
+        <p>© 2026 World Trivia. All rights reserved.</p>
+
+        <div class="socials">
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-x-twitter"></i>
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

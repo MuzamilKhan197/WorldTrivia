@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Trivia - Subscribe</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="navbar">
+
+        <div class="logo">
+            <i class="fa-solid fa-globe"></i> World Trivia
+        </div>
+
+        <nav>
+            <ul class="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+                <li><a href="trivia.html">Trivia</a></li>
+                <li><a href="categories.html">Categories</a></li>
+                <li><a href="leaderboard.html">Leaderboard</a></li>
+                <li><a href="subscribe.html" class="active">Subscribe</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+
+                <li>
+                    <button class="btn" id="themeBtn">🌙 Dark Mode</button>
+                </li>
+
+            </ul>
+        </nav>
+
+        <button class="hamburger" id="hamburger">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+    </header>
+
+    <!-- ================= DROPDOWN ================= -->
+    <div class="dropdown" id="dropdownMenu">
+
+        <a href="index.html">Home</a>
+        <a href="trivia.html">Trivia</a>
+        <a href="categories.html">Categories</a>
+        <a href="leaderboard.html">eaderboard</a>
+        <a href="subscribe.html">Subscribe</a>
+        <a href="contact.html">Contact</a>
+        <a href="quiz.html">Quiz</a>
+
+        <button class="dropdown-btn" id="themeBtnDropdown">
+            🌙 Dark Mode
+        </button>
+
+    </div>
+
+    <!-- OVERLAY -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- ================= MAIN ================= -->
+    <main>
+
+        <section class="subscribe-section">
+
+            <div class="subscribe-box">
+
+                <i class="fa-solid fa-envelope icon"></i>
+
+                <h2>Stay Updated 📬</h2>
+                <p>Get daily trivia facts & quizzes directly in your inbox.</p>
+
+                <form id="subscribeForm">
+
+                    <input type="text" id="email" placeholder="Enter email">
+
+                    <button type="submit" class="subscribe-btn">
+                        Subscribe Now
+                    </button>
+
+                </form>
+
+                <p id="successMsg"></p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+
+        <p>© 2026 World Trivia. All rights reserved.</p>
+
+        <div class="socials">
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-x-twitter"></i>
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
